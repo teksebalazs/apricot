@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="hu" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thai Export Kollekció | Tekse Kajszi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'tekse-bg': '#FAF6F0',
+                        'tekse-dark': '#2C1E16',
+                        'tekse-orange': '#D97736',
+                        'tekse-gold': '#C5A059',
+                        'tekse-light': '#FDFBF8'
+                    },
+                    fontFamily: {
+                        'serif': ['"Cormorant Garamond"', 'serif'],
+                        'sans': ['"Montserrat"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.07)',
+                        'glass-hover': '0 12px 40px 0 rgba(217, 119, 54, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF6F0;
+            color: #2C1E16;
+        }
+        .glass-nav {
+            background: rgba(253, 251, 248, 0.7);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        /* --- SZERKESZTÉSI JELÖLŐK (ha kész a feltöltés, ez a blokk törölhető) --- */
+
+        /* Kép helyőrző doboz */
+        .ph-image {
+            border: 3px dashed #C5A059;
+            border-radius: 1.5rem;
+            background: repeating-linear-gradient(45deg, rgba(197,160,89,0.08), rgba(197,160,89,0.08) 10px, rgba(197,160,89,0.16) 10px, rgba(197,160,89,0.16) 20px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #A9793C;
+            text-align: center;
+            padding: 1.5rem;
+        }
+        .ph-image svg { width: 2.5rem; height: 2.5rem; margin-bottom: 0.5rem; opacity: 0.7; }
+        .ph-image .ph-label {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.7rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+        .ph-image .ph-sub {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.65rem;
+            opacity: 0.75;
+            margin-top: 0.25rem;
+        }
+
+        /* Szöveg helyőrző blokk */
+        .ph-text {
+            border-left: 4px dashed #D97736;
+            background: rgba(217, 119, 54, 0.06);
+            border-radius: 0 0.75rem 0.75rem 0;
+            padding: 0.25rem 1.25rem;
+            position: relative;
+        }
+        .ph-text .ph-flag {
+            display: inline-block;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.65rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: #D97736;
+            background: rgba(217, 119, 54, 0.12);
+            padding: 0.15rem 0.6rem;
+            border-radius: 999px;
+            margin-bottom: 0.5rem;
+        }
+        /* --- JELÖLŐK VÉGE --- */
+    </style>
+</head>
+<body class="antialiased selection:bg-tekse-orange selection:text-white font-sans">
+
+    <!-- Navigáció -->
+    <nav class="fixed w-full z-50 glass-nav" id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="font-serif text-2xl md:text-3xl font-bold text-tekse-dark tracking-wide">
+                Tekse <span class="text-tekse-orange italic font-normal">Kajszi</span>
+            </a>
+            <a href="index.html#termekek" class="text-sm font-medium tracking-widest uppercase text-tekse-dark hover:text-tekse-orange transition-colors">
+                &larr; Vissza a kínálathoz
+            </a>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-24">
+        <div class="container mx-auto px-6 max-w-5xl">
+
+            <!-- Szerkesztési útmutató doboz -->
+            <div class="ph-text mb-16 py-4">
+                <span class="ph-flag">Útmutató</span>
+                <p class="text-sm text-tekse-dark/80">
+                    Ez az oldal egy sablon. A szaggatott, arany keretes dobozokba képeket kell feltöltened (cseréld le bennük az <code>&lt;img&gt;</code> címkék <code>src</code> hivatkozását a saját fájlodra), a narancssárga sávval jelölt szövegdobozokban pedig a saját szövegedet írd meg. Ha végeztél, ez az útmutató-doboz és a jelölő stílusok (a <code>&lt;style&gt;</code> rész "SZERKESZTÉSI JELÖLŐK" blokkja) bátran törölhetők.
+                </p>
+            </div>
+
+            <!-- Cím -->
+            <div class="text-center mb-16">
+                <span class="text-tekse-gold uppercase tracking-widest text-sm font-semibold">Büszkeségeink</span>
+                <h1 class="font-serif text-5xl md:text-6xl text-tekse-dark mt-4">Thai Export Kollekció</h1>
+                <div class="ph-text mt-6 inline-block text-left max-w-xl">
+                    <span class="ph-flag">Szöveg ide</span>
+                    <p class="font-serif italic text-xl text-tekse-dark/70">
+                        [Ide írj egy rövid, egy-két mondatos ajánlót / szlogent a termékről.]
+                    </p>
+                </div>
+            </div>
+
+            <!-- Fő bemutató kép -->
+            <div class="ph-image h-96 w-full mb-16">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14M14 8h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                <span class="ph-label">Fő kép helye</span>
+                <span class="ph-sub">Tölts fel egy nagy, szép terméket bemutató fotót ide (pl. a thai címkés csomagolásról)</span>
+            </div>
+
+            <!-- Hosszabb leírás -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-20">
+                <div class="md:col-span-2 space-y-6">
+                    <h2 class="font-serif text-3xl text-tekse-dark mb-2">A termékről</h2>
+                    <div class="ph-text py-4">
+                        <span class="ph-flag">Szöveg ide</span>
+                        <p class="text-gray-700 leading-relaxed">
+                            [Ide írj egy hosszabb, 2-4 bekezdéses bemutató szöveget az exportkollekcióról: milyen piacra készül, mi különbözteti meg a hazai kiszereléstől, milyen termékeket tartalmaz.]
+                        </p>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <h3 class="font-serif text-2xl text-tekse-dark mb-2">Adatok</h3>
+                    <div class="ph-text py-4">
+                        <span class="ph-flag">Szöveg ide</span>
+                        <ul class="text-sm text-gray-700 space-y-2">
+                            <li>[Exportpiac(ok) megnevezése]</li>
+                            <li>[Csomagolás / nyelvi lokalizáció]</li>
+                            <li>[Rendelhetőség / minimum mennyiség]</li>
+                            <li>[Ár, ha szeretnéd feltüntetni]</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Képgaléria -->
+            <h2 class="font-serif text-3xl text-tekse-dark mb-6 text-center">Galéria</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-20">
+                <div class="ph-image aspect-square">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14M14 8h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    <span class="ph-label">Kép 1</span>
+                </div>
+                <div class="ph-image aspect-square">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14M14 8h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    <span class="ph-label">Kép 2</span>
+                </div>
+                <div class="ph-image aspect-square">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14M14 8h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    <span class="ph-label">Kép 3</span>
+                </div>
+                <div class="ph-image aspect-square">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14M14 8h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    <span class="ph-label">Kép 4</span>
+                </div>
+            </div>
+
+            <!-- Vissza gomb -->
+            <div class="text-center">
+                <a href="index.html#termekek" class="inline-block bg-tekse-dark text-white px-8 py-4 rounded-full font-medium tracking-wide hover:bg-tekse-orange transition-colors duration-300 shadow-lg">
+                    &larr; Vissza a kínálathoz
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-tekse-dark text-tekse-light py-10 text-center text-xs text-gray-500 uppercase tracking-widest">
+        <p>&copy; 2026 Tekse Kajszi. Minden jog fenntartva.</p>
+    </footer>
+
+</body>
+</html>
